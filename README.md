@@ -1,6 +1,6 @@
-﻿# CoolMove: Smart Refrigeration System for Farmers
+﻿# Kold: Smart Refrigeration System for Farmers
 
-**CoolMove** is an IoT-enabled refrigeration system designed to help farmers preserve tomatoes and other short-shelf-life crops. It provides real-time temperature monitoring, GPS tracking, and GSM-based notifications to ensure produce stays fresh during transportation and storage.
+**Kold** is an IoT-enabled refrigeration system designed to help farmers preserve tomatoes and other short-shelf-life crops. It provides real-time temperature monitoring, GPS tracking, and GSM-based notifications to ensure produce stays fresh during transportation and storage.
 
 ## 🚀 Features
 
@@ -12,7 +12,7 @@
 
 ## 🧠 System Overview
 
-The CoolMove system integrates hardware and software components for end-to-end monitoring:
+The Kold system integrates hardware and software components for end-to-end monitoring:
 
 - **Firmware:** Arduino/PlatformIO code for DS18B20 and SIM808 modules.  
 - **Backend (coming soon):** Web server for data logging and visualization.  
@@ -29,6 +29,7 @@ The CoolMove system integrates hardware and software components for end-to-end m
 
 ## 🧩 Repository Structure
 http://kold.info-darho.workers.dev/
-http://coolmove-dashboard.onrender.com/api/data
+http://Kold-dashboard.onrender.com/api/data
+
 
 
